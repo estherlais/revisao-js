@@ -1,0 +1,83 @@
+/*Resetando configurações do navegador
+
+Pois alguns navegadores colocam margins e outras propriedades de                                                                                espaçamento por si mesmos por si mesmos o que diferencia o site em cada browser!
+
+* = TODAS AS TAGS 
+
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    /* ! 100vh é para o <body> usar toda a altura*/
+    height: 100vh;
+    /* ! display: flex é para organizar os filhos de <body> ou                                                                         posicioná-los de forma mais fácil */
+    display: flex;
+    background-color: #e6e6fa;
+    /* ? As propriedades abaixo vão funcionar por termos ativado o flex*/
+    justify-content: center; /* ? Alinhamento Horizontal (Dos filhos)*/
+    align-items: center; /* ? Alinhamento Vertical (Dos filhos)*/
+}
+
+.exemplo1{
+    border: solid 2px #dfb75b;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 8px 3px 10px #ffcb90;
+    background-color: #fffae6;
+}
+
+ul.pratos{
+    list-style-type: none; /* ! tirar as bolinhas do titulo*/
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+    text-align: left;
+    border-bottom: solid 1px #dfcb73;
+}
+
+ul.pratos li{
+    color: #eb4f6e;
+    background-color: #ffe77b;
+}
+
+/* ! - odd impares (os <li> impares...)*/
+
+ul.pratos li:nth-child(odd){
+    color: #ffd61e;
+    background-color: #eb4f6e;
+}
+
+ul.pratos li{
+    font-size: 18px;
+    padding: 8px;
+}
+
+button{
+    background-color: #ff69b4;
+    color: #ffffff;
+    font-size: 16px;
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+    box-shadow: 2px 2px 2px #dcdcdc;
+    transition: all 0.4s;
+}
+
+button:hover{
+    /* ^ Scale - Escala (Muda o tamanho) 1 = 100% (normal)
+    ^ 1.1 = 10% a mais (110%) */
+    /* ! translateY - movimento na vertical (eixo Y) */
+    transform: scale(1.1);
+}
+
+.transformado{
+    background-color: black;
+    padding: 30px;
+}
